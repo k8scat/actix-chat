@@ -1,18 +1,18 @@
 [package]
 name = "websocket-example"
-edition.workspace = true
-rust-version.workspace = true
+edition = "2024"
+rust-version = "1.85"
 
 [[bin]]
-name = "websocket-chat-server"
+name = "actix-chat-server"
 path = "src/main.rs"
 
 [dependencies]
-actix.workspace = true
-actix-files.workspace = true
-actix-web.workspace = true
-actix-web-actors.workspace = true
-
-env_logger.workspace = true
-log.workspace = true
-rand.workspace = true
+actix = "0.13"
+actix-web = "4.11"
+actix-ws = "0.3"
+env_logger = "0.11"
+log = "0.4"
+rand = "0.9"
+actix-web-actors = "4.1"
+actix-files = "0.6"

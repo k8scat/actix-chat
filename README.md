@@ -25,7 +25,6 @@
 启动服务器请使用以下命令
 
 ```sh
-cd websockets/chat
 cargo run --bin websocket-chat-server
 ```
 
